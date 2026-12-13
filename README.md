@@ -35,4 +35,4 @@ The flippers read the keyboard with `INP(56%)`, which needs real key-up/key-down
 
 ## Credits
 
-Kjell Post, Arosteknisterna Zimmermanskas Datasektion
+Kjell Post, Arosteknisterna Zimmermanska Datasektionen
