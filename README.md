@@ -32,3 +32,7 @@ RUN
 ```
 
 The flippers read the keyboard with `INP(56%)`, which needs real key-up/key-down events. Run the emulator at normal speed (below 12.5 MHz) so that `--faketype` is not turned on.
+
+## Credits
+
+Kjell Post, Arosteknisterna Zimmermanskas Datasektion
