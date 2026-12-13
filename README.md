@@ -4,6 +4,10 @@ A pinball game written in BASIC for the Luxor **ABC80**, a Swedish Z80-based hom
 
 ![Pinball running on the ABC80](screenshot.png)
 
+## In action
+
+![Pinball being played on the ABC80](pinball.gif)
+
 ## Scoring
 
 | Target        | Points        |
