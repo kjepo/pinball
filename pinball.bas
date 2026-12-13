@@ -1,4 +1,4 @@
-10 REM *** PINBALL 2 for ABC80 *** wedge flippers
+10 REM *** PINBALL for ABC80 *** wedge flippers
 20 REM Z=left flipper  M or -=right flipper  SPACE=both / plunger
 30 DIM T%(5%),O%(35%),O1%(35%),O2%(35%),O3%(35%),K1%(8%)
 40 W%=1% : IF PEEK(472%)=80% THEN W%=2%
@@ -11,7 +11,7 @@
 76 O3%(J%)=Y7% : O3%(J%+1%)=(37%-X7%)*W%+K% : J%=J%+2% : NEXT K% : NEXT I%
 80 FOR I%=0% TO 8% : READ K1%(I%) : NEXT I%
 100 ; CHR$(12%)
-110 ; "   * * *  P I N B A L L  2  * * *"
+110 ; "      * * *  P I N B A L L  * * *"
 120 ; : ; " Keep the ball in play with the"
 130 ; " flippers and score points:"
 140 ; : ; "   bumpers      100"
@@ -82,7 +82,7 @@
 1030 FOR J9%=1% TO N9% : READ Y5%,X5%,Y6%,X6% : GOSUB 900 : NEXT J9%
 1040 L%=0% : R%=0% : F1%=-1% : F2%=-1% : GOSUB 2000 : GOSUB 2100
 1050 FOR I%=0% TO 23% : ; CUR(I%,C9%) CHR$(135%); : NEXT I%
-1060 ; CUR(1%,C8%) "P I N B A L L  2"; : ; CUR(3%,C8%) "SCORE";
+1060 ; CUR(1%,C8%) "P I N B A L L"; : ; CUR(3%,C8%) "SCORE";
 1070 ; CUR(6%,C8%) "BALL"; : ; CUR(9%,C8%) "HIGH SCORE";
 1080 ; CUR(18%,C8%) "Z      LEFT"; : ; CUR(19%,C8%) "M -    RIGHT";
 1090 ; CUR(20%,C8%) "SPACE  BOTH"; : ; CUR(21%,C8%) "       LAUNCH";

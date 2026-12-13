@@ -2,7 +2,7 @@
 
 A pinball game written in BASIC for the Luxor **ABC80**, a Swedish Z80-based home computer from the early 1980s. The playfield is drawn with block graphics (`SETDOT`). The game works in both 40- and 80-column mode and checks the width at startup.
 
-![Pinball 2 running on the ABC80](screenshot.png)
+![Pinball running on the ABC80](screenshot.png)
 
 ## Scoring
 
